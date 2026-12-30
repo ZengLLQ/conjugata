@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.py text eol=lf linguist-language=Python
+*.md text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+tests/fixtures/* linguist-detectable=false
